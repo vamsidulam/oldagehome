@@ -68,21 +68,6 @@ export default function Gallery() {
             ))}
           </ul>
 
-          <Reveal className="gallery__caption-note">
-            <h2>About these photographs</h2>
-            <p>
-              <strong>The images currently shown are royalty-free stock photographs from Pexels, used only
-              as representative imagery. They are not photographs of Shanthi Nilayam, its residents, staff, facilities or
-              activities.</strong> Authentic, consented photographs of the centre will replace them as they are supplied.
-            </p>
-            <p>
-              Each authentic photograph will be captioned
-              with the activity or event name, location where relevant, date or year if known, and a brief
-              description. We do not identify residents or disclose personal information without
-              appropriate consent, and we avoid portraying people with disabilities as helpless or using their
-              experiences to solicit sympathy.
-            </p>
-          </Reveal>
         </div>
       </section>
 

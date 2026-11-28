@@ -1,5 +1,5 @@
 import { useSearchParams } from 'react-router-dom'
-import { Building2, ExternalLink, Gift, Globe, MapPin, Phone, Stethoscope, Wrench } from 'lucide-react'
+import { ExternalLink, Globe, MapPin, Phone } from 'lucide-react'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { enquiryLink, enquiryTopics, site, type EnquiryTopic } from '../data/site'
 import { PageHero } from '../components/ui/PageHero'
@@ -8,13 +8,6 @@ import { Reveal } from '../components/ui/Reveal'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { Button } from '../components/ui/Button'
 import { Photo } from '../components/ui/Photo'
-
-const supportOptions = [
-  { icon: Gift, title: 'Financial support', text: 'Explore how financial contributions could meet documented needs.', topic: 'csr' as EnquiryTopic },
-  { icon: Wrench, title: 'In-kind assistance', text: 'Equipment, materials or other practical assistance.', topic: 'other' as EnquiryTopic },
-  { icon: Stethoscope, title: 'Professional services', text: 'Volunteering, expertise and professional support.', topic: 'volunteering' as EnquiryTopic },
-  { icon: Building2, title: 'Institutional partnerships', text: 'Collaboration with institutions, CSR teams, trusts and foundations.', topic: 'institutional' as EnquiryTopic },
-]
 
 export default function Contact() {
   usePageMeta('Contact Shanthi Nilayam | Bonakal, Telangana', 'Contact Shanthi Nilayam Rehabilitation Centre in Bonakal, Khammam District, Telangana.')
@@ -97,19 +90,25 @@ export default function Contact() {
             <SectionHeading eyebrow="Directions" title="Find Shanthi Nilayam" />
             <Reveal delay={1}>
               <p>Visit us at Bonakal, Khammam District, Telangana.</p>
-              <p className="muted-small">
-                A map pointing to the centre's verified location, with a directions link, will be added once the
-                location is confirmed. Please call ahead if you plan to visit.
-              </p>
-              <ul className="directions__phones">
-                {site.phones.map((p) => (
-                  <li key={p.href}>
-                    <a href={p.href} className="btn btn--secondary btn--sm">
-                      <Phone size={15} aria-hidden="true" /> <span>{p.display}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              <div className="directions__actions">
+                <a
+                  href="https://www.google.com/maps/search/Shanthi+Nilayam+Bonakal+Khammam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn--primary btn--sm"
+                >
+                  GET DIRECTIONS
+                </a>
+                <ul className="directions__phones">
+                  {site.phones.map((p) => (
+                    <li key={p.href}>
+                      <a href={p.href} className="btn btn--secondary btn--sm">
+                        <Phone size={15} aria-hidden="true" /> <span>{p.display}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </Reveal>
           </div>
           <Reveal variant="scale" className="map" delay={1}>
@@ -143,28 +142,13 @@ export default function Contact() {
             lede="We welcome conversations with individuals, institutions, corporate representatives and philanthropic organisations interested in our work with persons with intellectual disabilities."
           />
           <Reveal delay={1}>
-            <p className="support-copy">
+            <p>
               If you would like to explore financial support, in-kind assistance, professional services or an
               institutional partnership, please contact us to discuss your proposal and the centre's current
               requirements.
             </p>
+            <Button to={enquiryLink('csr')}>DISCUSS SUPPORT OPTIONS</Button>
           </Reveal>
-          <ul className="support-grid">
-            {supportOptions.map((o, i) => (
-              <Reveal as="li" key={o.title} delay={i} className="support-card">
-                <o.icon size={26} strokeWidth={1.4} aria-hidden="true" />
-                <h3>{o.title}</h3>
-                <p>{o.text}</p>
-                <Button to={enquiryLink(o.topic)} variant="text" size="sm">
-                  DISCUSS SUPPORT OPTIONS
-                </Button>
-              </Reveal>
-            ))}
-          </ul>
-          <p className="muted-small support-disclaimer">
-            Contacting the centre does not itself establish CSR eligibility, approval or any tax benefit, and no
-            donation is received through this website.
-          </p>
         </div>
       </section>
     </>

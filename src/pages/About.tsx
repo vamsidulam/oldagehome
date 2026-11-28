@@ -47,42 +47,29 @@ export default function About() {
       />
 
       <section className="section" id="story">
-        <div className="container split">
-          <div className="split__text">
-            <SectionHeading eyebrow="Our story" title="A Journey of Service Since 2004" />
-            <Reveal delay={1}>
-              <p className="lead">
-                Established in 2004, Shanthi Nilayam Rehabilitation Centre for Persons with Intellectual Disabilities
-                is based in Bonakal, Khammam District, Telangana.
-              </p>
-              <p>
-                The centre's work is focused on serving persons with intellectual disabilities through care,
-                rehabilitation, skill development and community-oriented initiatives.
-              </p>
-              <p>
-                We recognise that the needs of every individual are different. Support must therefore be approached
-                with patience, respect and an understanding of each person's abilities and circumstances.
-              </p>
-              <p>
-                Our work also reflects the importance of community awareness. Families, caregivers, institutions and
-                local communities all have a role in creating an environment where persons with intellectual
-                disabilities are understood, respected and included.
-              </p>
-            </Reveal>
-          </div>
-          <Reveal variant="scale" className="story-side">
-            <ol className="story-line">
-              <li>
-                <span>{site.established}</span>
-                <p>Shanthi Nilayam is established in Bonakal, Khammam District.</p>
-              </li>
-              <li className="is-pending">
-                <span>Next</span>
-                <p>Further verified milestones will be added as records become available.</p>
-              </li>
-            </ol>
-            <p className="story-side__quote">
-              Compassion becomes meaningful when it is translated into responsible, practical service.
+        <div className="container">
+          <SectionHeading eyebrow="Our story" title="A Journey of Service Since 2004" />
+          <Reveal delay={1}>
+            <p className="lead">
+              Established in 2004, Shanthi Nilayam Rehabilitation Centre for Persons with Intellectual Disabilities
+              is based in Bonakal, Khammam District, Telangana.
+            </p>
+            <p>
+              The centre's work is focused on serving persons with intellectual disabilities through care,
+              rehabilitation, skill development and community-oriented initiatives.
+            </p>
+            <p>
+              We recognise that the needs of every individual are different. Support must therefore be approached
+              with patience, respect and an understanding of each person's abilities and circumstances.
+            </p>
+            <p>
+              Our work also reflects the importance of community awareness. Families, caregivers, institutions and
+              local communities all have a role in creating an environment where persons with intellectual
+              disabilities are understood, respected and included.
+            </p>
+            <p>
+              As we continue our work, we remain guided by the belief that compassion becomes meaningful when it
+              is translated into responsible, practical service.
             </p>
           </Reveal>
         </div>
@@ -114,7 +101,7 @@ export default function About() {
 
       <section className="section section--beige" id="values">
         <div className="container">
-          <SectionHeading eyebrow="Our core values" title="What Guides Every Decision" align="center" />
+          <SectionHeading title="Our Core Values" align="center" />
           <ul className="values">
             {values.map((v, i) => (
               <Reveal as="li" key={v.title} delay={i % 3} className="value">
@@ -192,10 +179,6 @@ export default function About() {
                 </li>
               ))}
             </ul>
-            <p className="people__note">
-              This space is reserved for the centre's founder, management or governing body, with verified names,
-              roles and approved photographs. No details are shown until the organisation confirms them.
-            </p>
           </Reveal>
         </div>
       </section>

@@ -3,8 +3,6 @@ import { Photo } from '../ui/Photo'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 
-const areas = ['Community-Based Rehabilitation', 'Awareness Activities', 'Self-Help Group Awareness', 'Rural Development Initiatives']
-
 export function OutreachPreview() {
   return (
     <section className="section outreach-preview">
@@ -16,11 +14,10 @@ export function OutreachPreview() {
               Disability awareness and inclusion are not responsibilities that belong to one institution alone. They
               require the participation of families, communities and society.
             </p>
-            <ul className="trail">
-              {areas.map((a) => (
-                <li key={a}>{a}</li>
-              ))}
-            </ul>
+            <p>
+              Shanthi Nilayam's community-oriented work includes community-based rehabilitation, awareness
+              activities, self-help group awareness and rural development initiatives.
+            </p>
             <p>
               Through these areas of work, we seek to contribute to greater understanding, informed participation and
               more inclusive communities.

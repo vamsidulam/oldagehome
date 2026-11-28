@@ -10,7 +10,7 @@ export function Footer() {
         <div className="footer__brand">
           <FooterLogo />
           <p className="footer__desc">{site.descriptor}</p>
-          <p className="footer__tagline sr-only">{site.tagline.toUpperCase()}</p>
+          <p className="footer__tagline">{site.tagline.toUpperCase()}</p>
         </div>
 
         <nav className="footer__col" aria-label="Footer">

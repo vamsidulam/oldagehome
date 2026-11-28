@@ -39,7 +39,7 @@ export function Intro() {
           </Reveal>
           <Reveal delay={2}>
             <blockquote className="pullquote">
-              Service is not merely an act of kindness. It is a responsibility towards humanity.
+              Our guiding principle is simple: Service is not merely an act of kindness. It is a responsibility towards humanity.
             </blockquote>
             <Button to="/about">DISCOVER OUR STORY</Button>
           </Reveal>

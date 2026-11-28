@@ -25,7 +25,7 @@ const stories: Story[] = [
     eyebrow: 'Community-based rehabilitation',
     title: 'Inclusion Is a Shared Responsibility',
     body: 'Community-based rehabilitation recognises that support for persons with disabilities involves more than one institution. Families, local communities, service providers and other stakeholders can all play important roles. This area of work focuses on the importance of awareness, participation and appropriate community-level support.',
-    pending: 'Locations served, activities, dates, partners and outcomes',
+    pending: 'Locations served, activities conducted, dates, partners and outcomes',
     slot: 'outreach-cbr',
   },
   {
@@ -34,7 +34,7 @@ const stories: Story[] = [
     eyebrow: 'Community awareness',
     title: 'Understanding Is the Beginning of Inclusion',
     body: 'Awareness can help challenge misconceptions about intellectual disability and encourage more respectful attitudes. Community awareness initiatives can provide opportunities to discuss disability, support needs, inclusion and the importance of treating every person with dignity.',
-    pending: 'Programme descriptions, photographs and event reports',
+    pending: 'Programme descriptions, photographs, participant numbers and event reports, where records are available',
     slot: 'outreach-awareness',
   },
   {

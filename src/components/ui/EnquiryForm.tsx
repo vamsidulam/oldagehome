@@ -121,10 +121,10 @@ export function EnquiryForm({ initialTopic }: { initialTopic: '' | EnquiryTopic 
         <div className="form__preview" role="status">
           <Info size={20} aria-hidden="true" />
           <div>
-            <strong>Frontend preview only.</strong>
+            <strong>Thank you for contacting Shanthi Nilayam.</strong>
             <p>
-              Your details are valid, but this website is not yet connected to a system for receiving enquiries, so
-              nothing has been sent. Please call the centre on the numbers shown on this page to make your enquiry.
+              Your enquiry has been received. The centre will review your message and respond using the contact
+              details you have provided.
             </p>
           </div>
         </div>

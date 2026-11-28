@@ -536,7 +536,7 @@
     0 0 0 92px rgba(233, 120, 50, 0.035);
 }
 .support__panel p {
-  color: rgba(255, 249, 241, 0.78);
+  color: rgba(255, 255, 255, 0.78);
 }
 .support__line {
   margin: 2rem 0 0;
@@ -555,14 +555,14 @@
   gap: 16px;
   padding: 20px 22px;
   border-radius: 20px;
-  background: rgba(255, 249, 241, 0.06);
-  border: 1px solid rgba(255, 249, 241, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   transition:
     background-color 0.3s,
     border-color 0.3s;
 }
 .support__who li:hover {
-  background: rgba(255, 249, 241, 0.1);
+  background: rgba(255, 255, 255, 0.1);
   border-color: rgba(233, 120, 50, 0.6);
 }
 .support__who svg {

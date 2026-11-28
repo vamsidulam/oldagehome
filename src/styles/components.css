@@ -33,7 +33,7 @@
   color: #66655f;
 }
 .on-dark {
-  color: rgba(255, 249, 241, 0.78);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 /* ---------- Buttons ---------- */
@@ -109,7 +109,7 @@
   color: var(--charcoal);
 }
 .btn--light {
-  border-color: rgba(255, 249, 241, 0.55);
+  border-color: rgba(255, 255, 255, 0.55);
   color: var(--ivory);
 }
 .btn--light:hover {
@@ -149,7 +149,7 @@
   margin-inline: clamp(0px, 1.2vw, 18px);
 }
 .section--dark p {
-  color: rgba(255, 249, 241, 0.74);
+  color: rgba(255, 255, 255, 0.74);
 }
 .section--dark h2,
 .section--dark h3 {
@@ -194,7 +194,7 @@
   color: var(--ivory);
 }
 .sh--light .sh__lede {
-  color: rgba(255, 249, 241, 0.76);
+  color: rgba(255, 255, 255, 0.76);
 }
 .sh--left {
   margin-bottom: clamp(24px, 3vw, 36px);
@@ -244,10 +244,10 @@
   color: var(--charcoal);
 }
 .photo--sand {
-  background: linear-gradient(155deg, #f3e3cf 0%, #e8e5dc 58%, #f0c7a5 140%);
+  background: linear-gradient(135deg, #e0e0e0 0%, #ececec 100%);
 }
 .photo--ivory {
-  background: linear-gradient(155deg, #fdf3e4 0%, #f2ecdf 100%);
+  background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
 }
 .photo--dusk {
   background: linear-gradient(155deg, #343835 0%, #2a2d2b 100%);
@@ -266,7 +266,7 @@
   background: rgba(32, 35, 33, 0.72);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  color: rgba(255, 249, 241, 0.92);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 0.6rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -283,7 +283,7 @@
   pointer-events: none;
 }
 .photo--dusk::after {
-  border-color: rgba(255, 249, 241, 0.22);
+  border-color: rgba(255, 255, 255, 0.22);
 }
 .photo__shape {
   position: absolute;
@@ -326,7 +326,7 @@
   color: var(--text-soft);
 }
 .photo--dusk .photo__label span {
-  color: rgba(255, 249, 241, 0.65);
+  color: rgba(255, 255, 255, 0.65);
 }
 .photo__label em {
   margin-top: 6px;
@@ -354,7 +354,7 @@
   color: #66655f;
 }
 .section--dark .figure figcaption {
-  color: rgba(255, 249, 241, 0.62);
+  color: rgba(255, 255, 255, 0.62);
 }
 
 /* ---------- Chips ---------- */
@@ -496,7 +496,7 @@
   margin-top: -1.2rem;
 }
 .cta--dark .cta__text {
-  color: rgba(255, 249, 241, 0.78);
+  color: rgba(255, 255, 255, 0.78);
 }
 .cta--warm .cta__text {
   color: rgba(32, 35, 33, 0.85);

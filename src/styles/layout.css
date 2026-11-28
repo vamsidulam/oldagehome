@@ -10,7 +10,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(255, 249, 241, 0.88);
+  background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(14px) saturate(1.2);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   border-bottom: 1px solid var(--line);
@@ -40,13 +40,14 @@
 }
 .brand__lockup {
   display: flex;
-  align-items: center;
-  gap: 13px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
   min-width: 0;
 }
 .brand__logo {
   display: block;
-  height: 66px;
+  height: 52px;
   width: auto;
   max-width: 100%;
   transition: transform 0.4s var(--ease);
@@ -54,14 +55,29 @@
 .brand:hover .brand__logo {
   transform: scale(1.02);
 }
+.brand__desc {
+  display: none;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  line-height: 1.2;
+  max-width: 32ch;
+}
+@media (min-width: 640px) {
+  .brand__desc {
+    display: block;
+  }
+}
 @media (min-width: 1240px) {
   .brand__logo {
-    height: calc(var(--header-h) - 12px);
+    height: 56px;
   }
 }
 @media (max-width: 479px) {
   .brand__logo {
-    height: 58px;
+    height: 48px;
   }
 }
 .nav {
@@ -239,7 +255,7 @@
   border-radius: var(--r-xl) var(--r-xl) 0 0;
 }
 .footer p {
-  color: rgba(255, 249, 241, 0.72);
+  color: rgba(255, 255, 255, 0.72);
 }
 .footer__grid {
   display: grid;
@@ -259,6 +275,15 @@
 .footer__desc {
   margin: 18px 0 0;
   font-size: 0.86rem;
+  max-width: 40ch;
+}
+.footer__tagline {
+  margin: 10px 0 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange);
   max-width: 40ch;
 }
 .footer__h {
@@ -282,12 +307,12 @@
   color: var(--orange);
 }
 .footer__soon {
-  color: rgba(255, 249, 241, 0.55);
+  color: rgba(255, 255, 255, 0.55);
 }
 .footer__soon small {
   margin-left: 8px;
   padding: 2px 8px;
-  border: 1px solid rgba(255, 249, 241, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 999px;
   font-size: 0.62rem;
   letter-spacing: 0.1em;
@@ -297,7 +322,7 @@
   display: flex;
   gap: 12px;
   margin: 0 0 12px;
-  color: rgba(255, 249, 241, 0.85);
+  color: rgba(255, 255, 255, 0.85);
 }
 .footer__address svg {
   flex: none;
@@ -306,7 +331,7 @@
 }
 .footer__legal {
   padding-block: 24px 32px;
-  border-top: 1px solid rgba(255, 249, 241, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 .footer__legal p {
   margin: 0;
@@ -316,5 +341,5 @@
 
 .footer__credit {
   margin-top: 8px !important;
-  color: rgba(255, 249, 241, 0.55) !important;
+  color: rgba(255, 255, 255, 0.55) !important;
 }

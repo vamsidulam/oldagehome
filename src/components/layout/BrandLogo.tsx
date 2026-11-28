@@ -8,7 +8,7 @@ export function BrandLogo() {
   return (
     <span className="brand__lockup">
       <img className="brand__logo" src={logo} alt={ALT} width={1023} height={427} decoding="async" />
-      <span className="sr-only">{site.descriptor}</span>
+      <span className="brand__desc">{site.descriptor}</span>
     </span>
   )
 }

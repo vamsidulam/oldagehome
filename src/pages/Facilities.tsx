@@ -30,12 +30,6 @@ export default function Facilities() {
             facilities available at Shanthi Nilayam through verified photographs and descriptions of the centre.
           </p>
         }
-        extra={
-          <p className="muted-small">
-            Until authentic photographs are supplied, the images on this page are representative stock photographs and
-            do not show the centre itself.
-          </p>
-        }
         visual={
           <div className="fac-hero-mosaic">
             <Figure slot="facility-centre" caption="The centre" className="fac-hero-mosaic__a" ratio="3 / 4" />

@@ -1,16 +1,17 @@
 :root {
-  /* Brand palette */
+  /* Brand palette — orange, white, black */
   --orange: #e97832;
-  --orange-ink: #b14f17; /* accessible orange for small text on ivory/white */
-  --orange-soft: rgba(233, 120, 50, 0.12);
+  --orange-ink: #b14f17; /* accessible orange for small text on white */
+  --orange-soft: rgba(233, 120, 50, 0.1);
   --charcoal: #202321;
-  --ivory: #fff9f1;
-  --beige: #e8e5dc;
+  --ivory: #ffffff;
+  --beige: #f2f2f2;
   --white: #ffffff;
-  --muted: #77766f;
-  --text-soft: #54534d; /* body secondary text: AA-contrast cousin of --muted */
-  --line: rgba(32, 35, 33, 0.12);
-  --line-strong: rgba(32, 35, 33, 0.28);
+  --muted: #666666;
+  --ink-muted: #888888;
+  --text-soft: #3a3a3a;
+  --line: rgba(0, 0, 0, 0.12);
+  --line-strong: rgba(0, 0, 0, 0.28);
   --danger: #b3261e;
 
   --font-serif: 'Playfair Display', 'Iowan Old Style', Georgia, serif;

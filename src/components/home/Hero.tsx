@@ -26,15 +26,15 @@ export function Hero() {
             community outreach, we strive to create opportunities for greater independence, participation and
             inclusion.
           </p>
-          <div className="hero__actions anim-in" style={d(4)}>
+          <p className="hero__quote anim-in" style={d(4)}>
+            Because a more compassionate world begins when we recognise the worth of every human life.
+          </p>
+          <div className="hero__actions anim-in" style={d(5)}>
             <Button to="/services">EXPLORE OUR SERVICES</Button>
             <Button to="/contact?topic=other#support" variant="secondary">
               SUPPORT OUR MISSION
             </Button>
           </div>
-          <p className="hero__quote anim-in" style={d(5)}>
-            Because a more compassionate world begins when we recognise the worth of every human life.
-          </p>
         </div>
 
         <div className="hero__visual anim-in" style={d(2)}>

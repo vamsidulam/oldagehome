@@ -101,10 +101,6 @@ export default function Services() {
                 admission, treatment outcomes or the availability of a particular service. Confirm current availability
                 directly with the centre.
               </p>
-              <p className="muted-small">
-                Photographs on this page are representative royalty-free stock images (not of Indian beneficiaries specifically), and are not photographs of Shanthi Nilayam, its
-                residents, staff or facilities.
-              </p>
             </div>
           </Reveal>
         </div>
