@@ -6,7 +6,6 @@ import { PageHero } from '../components/ui/PageHero'
 import { Photo } from '../components/ui/Photo'
 import { slotDescription } from '../data/photos'
 import { Lightbox } from '../components/ui/Lightbox'
-import { Reveal } from '../components/ui/Reveal'
 import { CTASection } from '../components/ui/CTASection'
 
 type Filter = 'all' | GalleryCategory
