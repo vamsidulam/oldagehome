@@ -1,4 +1,3 @@
-import { ShieldCheck } from 'lucide-react'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { enquiryLink } from '../data/site'
 import { PageHero } from '../components/ui/PageHero'
@@ -6,15 +5,6 @@ import { Figure } from '../components/ui/Figure'
 import { Reveal } from '../components/ui/Reveal'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { CTASection } from '../components/ui/CTASection'
-
-const safetyPoints = [
-  'Safety arrangements',
-  'Accessible entrances',
-  'Washrooms',
-  'Mobility access',
-  'Supervision',
-  'Other support features',
-]
 
 export default function Facilities() {
   usePageMeta('Our Facilities | Shanthi Nilayam, Bonakal', 'The premises and spaces of Shanthi Nilayam Rehabilitation Centre in Bonakal, Khammam District.')
@@ -44,13 +34,10 @@ export default function Facilities() {
             <div className="fac-centre__text">
               <SectionHeading eyebrow="01 · The centre" title="A Place Dedicated to Service" />
               <Reveal delay={1}>
-                <p className="lead">
-                  Shanthi Nilayam is located in Bonakal, Khammam District, Telangana.
-                </p>
                 <p>
-                  This page presents the centre's premises and available facilities so that families, visitors,
-                  prospective partners and well-wishers can better understand the environment in which its work takes
-                  place.
+                  Shanthi Nilayam is located in Bonakal, Khammam District, Telangana. This page presents the centre's
+                  premises and available facilities so that families, visitors, prospective partners and well-wishers
+                  can better understand the environment in which its work takes place.
                 </p>
               </Reveal>
             </div>
@@ -69,13 +56,12 @@ export default function Facilities() {
           <SectionHeading eyebrow="02 · Residential facilities" title="Supporting Everyday Living" />
           <div className="fac-res">
             <Reveal className="fac-res__text">
-              <p className="lead">Where residential accommodation is provided, families deserve clear and accurate information.</p>
               <p>
-                Living arrangements, common spaces, care facilities and relevant accessibility features will be
-                described here once confirmed by the centre, so that families can understand the environment before
-                making an enquiry.
+                If residential accommodation is currently provided, the actual living arrangements, available common
+                spaces, care facilities and relevant accessibility features are described. Information is clear and
+                accurate so that families can understand the environment before making an enquiry.
               </p>
-              <p className="muted-small">Photographs will not identify residents unless appropriate consent has been obtained.</p>
+              <p className="muted-small">Photographs of actual residential spaces will not identify residents unless appropriate consent has been obtained.</p>
             </Reveal>
             <Reveal variant="scale" className="fac-res__a">
               <Figure slot="facility-residential" caption="Residential space" ratio="4 / 5" />
@@ -93,7 +79,7 @@ export default function Facilities() {
             tone="light"
             eyebrow="03 · Rehabilitation and activity areas"
             title="Spaces for Participation and Learning"
-            lede="Where available, the spaces used for rehabilitation activities, functional skills, learning and other daily programmes will be shown here, with an explanation of how each space is used and which activities take place there."
+            lede="Where available, the spaces used for rehabilitation activities, functional skills, learning and other daily programmes are shown here. Each space is described with an explanation of how it is used and which activities take place there."
           />
           <div className="fac-activity">
             <Reveal variant="scale" className="fac-activity__a">
@@ -107,49 +93,28 @@ export default function Facilities() {
       </section>
 
       <section className="section" id="training">
-        <div className="container split split--reverse">
-          <div className="split__text">
-            <SectionHeading eyebrow="04 · Training and skill development" title="Opportunities to Practise and Learn" />
-            <Reveal delay={1}>
-              <p>
-                If the centre has dedicated training spaces, they will be introduced here with a description of the
-                types of activities undertaken.
-              </p>
-              <p>
-                Details of available equipment, learning materials and training programmes are included only when
-                verified by the centre.
-              </p>
-            </Reveal>
-          </div>
-          <Reveal variant="scale">
-            <Figure slot="facility-training" caption="Training space · photograph to be added" ratio="5 / 4" />
+        <div className="container" style={{ maxWidth: 720, textAlign: 'center' }}>
+          <SectionHeading align="center" eyebrow="04 · Training and skill development" title="Opportunities to Practise and Learn" />
+          <Reveal delay={1}>
+            <p>
+              If the centre has dedicated training spaces, introduce them here and describe the types of activities
+              undertaken. Include details of available equipment, learning materials and training programmes only
+              when verified.
+            </p>
           </Reveal>
         </div>
       </section>
 
       <section className="section section--beige" id="safety">
-        <div className="container fac-safety">
-          <div>
-            <SectionHeading eyebrow="05 · Safety, accessibility and comfort" title="An Environment That Respects Individual Needs" />
-            <Reveal delay={1}>
-              <p>
-                Factual information about the safety arrangements, accessible entrances, washrooms, mobility access,
-                supervision and other support features that are actually available will be provided here. We avoid
-                broad claims and describe only what the centre confirms.
-              </p>
-            </Reveal>
-          </div>
-          <Reveal className="fac-safety__list" delay={1}>
-            <ShieldCheck size={26} strokeWidth={1.4} aria-hidden="true" />
-            <h3>To be confirmed with the centre</h3>
-            <ul>
-              {safetyPoints.map((p) => (
-                <li key={p}>
-                  <span>{p}</span>
-                  <em>Pending verification</em>
-                </li>
-              ))}
-            </ul>
+        <div className="container" style={{ maxWidth: 720, textAlign: 'center' }}>
+          <SectionHeading align="center" eyebrow="05 · Safety, accessibility and comfort" title="An Environment That Respects Individual Needs" />
+          <Reveal delay={1}>
+            <p>
+              Factual information about relevant safety arrangements, accessible entrances, washrooms, mobility
+              access, supervision and other support features that are actually available is provided here. General
+              claims such as "fully accessible," "state-of-the-art" or "best-in-class" are not made unless
+              supported by evidence.
+            </p>
           </Reveal>
         </div>
       </section>

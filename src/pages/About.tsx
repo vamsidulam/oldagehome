@@ -47,8 +47,8 @@ export default function About() {
       />
 
       <section className="section" id="story">
-        <div className="container">
-          <SectionHeading eyebrow="Our story" title="A Journey of Service Since 2004" />
+        <div className="container" style={{ maxWidth: 720, textAlign: 'center' }}>
+          <SectionHeading align="center" eyebrow="Our story" title="A Journey of Service Since 2004" />
           <Reveal delay={1}>
             <p className="lead">
               Established in 2004, Shanthi Nilayam Rehabilitation Centre for Persons with Intellectual Disabilities
@@ -76,26 +76,32 @@ export default function About() {
       </section>
 
       <section className="section section--dark vm" aria-label="Vision and mission">
-        <div className="container vm__grid">
-          <Reveal className="vm__card">
-            <Eye size={30} strokeWidth={1.3} aria-hidden="true" />
-            <p className="eyebrow">Our vision</p>
-            <h2>A Society Where Every Individual Belongs</h2>
-            <p>
-              To contribute to a society where persons with intellectual disabilities are treated with dignity,
-              included in community life and supported to develop their abilities and participate as fully as
-              possible.
-            </p>
-          </Reveal>
-          <Reveal className="vm__card" delay={2}>
-            <Compass size={30} strokeWidth={1.3} aria-hidden="true" />
-            <p className="eyebrow">Our mission</p>
-            <h2>Care with Compassion. Support with Purpose.</h2>
-            <p>
-              To serve persons with intellectual disabilities through appropriate care, rehabilitation, functional
-              skill development and community-oriented initiatives, while promoting respect, awareness and inclusion.
-            </p>
-          </Reveal>
+        <div className="container">
+          <div className="vm__grid">
+            <Reveal className="vm__card">
+              <Eye size={30} strokeWidth={1.3} aria-hidden="true" />
+              <p className="eyebrow">Our vision</p>
+              <h2>A Society Where Every Individual Belongs</h2>
+              <p>
+                To contribute to a society where persons with intellectual disabilities are treated with dignity,
+                included in community life and supported to develop their abilities and participate as fully as
+                possible.
+              </p>
+            </Reveal>
+            <Reveal className="vm__card" delay={2}>
+              <Compass size={30} strokeWidth={1.3} aria-hidden="true" />
+              <p className="eyebrow">Our mission</p>
+              <h2>Care with Compassion. Support with Purpose.</h2>
+              <p>
+                To serve persons with intellectual disabilities through appropriate care, rehabilitation, functional
+                skill development and community-oriented initiatives, while promoting respect, awareness and inclusion.
+              </p>
+            </Reveal>
+          </div>
+          <p className="muted-small" style={{ textAlign: 'center', marginTop: '2rem', width: '100%', display: 'block' }}>
+            The vision and mission above are proposed website copy and must be formally approved by the
+            organisation's management.
+          </p>
         </div>
       </section>
 
@@ -179,6 +185,7 @@ export default function About() {
                 </li>
               ))}
             </ul>
+           
           </Reveal>
         </div>
       </section>

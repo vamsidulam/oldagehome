@@ -20,6 +20,7 @@ export interface Service {
   heading: string
   body: string
   focus: string
+  note?: string
   slot: PhotoSlot
   topic: EnquiryTopic
 }
@@ -35,6 +36,7 @@ export const services: Service[] = [
     body: 'Residential care, where provided, involves supporting individuals in their daily routines and care needs within an appropriate living environment. The approach should respect personal dignity, individual preferences, safety and opportunities for participation.',
     focus:
       "To provide appropriate care and support in accordance with the centre's actual residential facilities, operating arrangements and individual care needs.",
+    note: 'Confirm the current residential arrangements and admission process before publication.',
     slot: 'service-residential',
     topic: 'residential',
   },
@@ -112,6 +114,7 @@ export const services: Service[] = [
     body: 'Vocational training can provide opportunities to learn practical tasks, practise skills and explore meaningful forms of participation. Training should be adapted to the abilities, interests and support needs of each individual.',
     focus:
       'To support practical skill development through the vocational activities actually offered by the centre.',
+    note: 'Add specific trades, training modules, products, employment outcomes or partnerships only when verified.',
     slot: 'service-vocational',
     topic: 'services',
   },

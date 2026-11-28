@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { Info } from 'lucide-react'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { services } from '../data/services'
@@ -6,7 +5,6 @@ import { enquiryLink } from '../data/site'
 import { PageHero } from '../components/ui/PageHero'
 import { Photo } from '../components/ui/Photo'
 import { Reveal } from '../components/ui/Reveal'
-import { Button } from '../components/ui/Button'
 import { CTASection } from '../components/ui/CTASection'
 
 export default function Services() {
@@ -38,21 +36,7 @@ export default function Services() {
             <Photo slot="services-hero" ratio="4 / 5" className="svc-hero-visual__photo" priority sizes="(min-width: 900px) 440px, 90vw" />
           </div>
         }
-      >
-        <nav className="svc-index" aria-label="Jump to a service">
-          <ol>
-            {services.map((s, i) => (
-              <li key={s.id}>
-                <Link to={`/services#${s.id}`}>
-                  <span className="svc-index__n">{String(i + 1).padStart(2, '0')}</span>
-                  <s.icon size={16} strokeWidth={1.6} aria-hidden="true" />
-                  <span>{s.name}</span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </nav>
-      </PageHero>
+      />
 
       {services.map((s, i) => (
         <section
@@ -82,9 +66,7 @@ export default function Services() {
                   <h3>Our focus</h3>
                   <p>{s.focus}</p>
                 </div>
-                <Button to={enquiryLink(s.topic)} variant="secondary" size="sm">
-                  ENQUIRE ABOUT OUR SERVICES
-                </Button>
+                {s.note && <p className="muted-small">{s.note}</p>}
               </Reveal>
             </div>
           </div>
